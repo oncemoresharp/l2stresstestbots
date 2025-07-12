@@ -1,0 +1,7 @@
+.idea
+FoxWalker.iml
+build
+# Project exclude paths
+/out/
+# Project exclude paths
+/archive/
